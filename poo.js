@@ -1,0 +1,1 @@
+class Estudiante{constructor(n,e){this.nombre=n;this.edad=e;}presentar(){return `Soy ${this.nombre} y tengo ${this.edad}`;}}console.log(new Estudiante('Julieta',17).presentar());

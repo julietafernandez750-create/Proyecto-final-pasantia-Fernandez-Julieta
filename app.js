@@ -1,0 +1,3 @@
+// JS principal
+const form=document.getElementById('form-estudiante');const card=document.getElementById('card-info');const salida=document.getElementById('resultado');form.addEventListener('submit',e=>{e.preventDefault();let n=document.getElementById('nombre').value;let e2=Number(document.getElementById('edad').value);let c=document.getElementById('curso').value;if(e2>=18){salida.innerText=`Hola ${n}, sos mayor y elegiste ${c}`;card.className='card mayor';}else{salida.innerText=`Hola ${n}, sos menor y elegiste ${c}`;card.className='card menor';}});
+const canvas=document.getElementById('miCanvas');const ctx=canvas.getContext('2d');ctx.fillStyle='#4b7bec';ctx.fillRect(10,10,180,80);ctx.fillStyle='white';ctx.fillText('Canvas OK',60,60);

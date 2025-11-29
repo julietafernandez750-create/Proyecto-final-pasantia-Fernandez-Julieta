@@ -1,0 +1,1 @@
+let lista=['Ana','Luis','Tomás'];let cola=[];cola.push('Turno1');cola.push('Turno2');console.log(lista,cola);
